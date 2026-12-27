@@ -10,29 +10,29 @@ import { Callout } from "fumadocs-ui/components/callout";
 <Step>
 ## Docker Compose file
 
-Download the [docker-compose.yml](https://github.com/0PandaDEV/Ziit/blob/main/docker-compose.yml) file from the github repository.
+Download the [compose.yml](https://github.com/0PandaDEV/Ziit/blob/main/compose.yml) file from the github repository.
 
 ```bash title="Download using CLI"
-curl -o docker-compose.yml https://raw.githubusercontent.com/0PandaDEV/Ziit/refs/heads/main/docker-compose.yml
+curl -o compose.yml https://raw.githubusercontent.com/0PandaDEV/Ziit/refs/heads/main/compose.yml
 ```
 
 </Step>
 <Step>
 ## Configure Docker Compose
 
-Edit the environment variables in the `docker-compose.yml` file to set your configuration values:
+Edit the environment variables in the `compose.yml` file to set your configuration values:
 
 | Variable                    | Description                                                                                |
 | --------------------------- | ------------------------------------------------------------------------------------------ |
-| `NUXT_DATABASE_URL`         | PostgreSQL connection string. Example: `postgresql://postgres:CHANGEME@postgres:5432/ziit` |
-| `NUXT_PASETO_KEY`           | PASETO local key (Generate with `echo k4.local.$(openssl rand -base64 32)`)                |
-| `NUXT_ADMIN_KEY`            | Password for the admin dashboard (Generate with `openssl rand -base64 64`)                 |
-| `NUXT_BASE_URL`             | Base URL of the Ziit instance, including protocol. Example: `https://ziit.example.com`     |
-| `NUXT_DISABLE_REGISTRATION` | Disable user registration                                                                  |
-| `NUXT_GITHUB_CLIENT_ID`     | GitHub OAuth client ID                                                                     |
-| `NUXT_GITHUB_CLIENT_SECRET` | GitHub OAuth client secret                                                                 |
-| `NUXT_EPILOGUE_APP_ID`      | Epilogue OAuth application ID                                                              |
-| `NUXT_EPILOGUE_APP_SECRET`  | Epilogue OAuth application secret                                                          |
+| `ZIIT_DATABASE_URL`         | PostgreSQL connection string. Example: `postgresql://postgres:CHANGEME@postgres:5432/ziit` |
+| `ZIIT_PASETO_KEY`           | PASETO local key (Generate with `echo k4.local.$(openssl rand -base64 32)`)                |
+| `ZIIT_ADMIN_KEY`            | Password for the admin dashboard (Generate with `openssl rand -base64 64`)                 |
+| `ZIIT_BASE_URL`             | Base URL of the Ziit instance, including protocol. Example: `https://ziit.example.com`     |
+| `ZIIT_DISABLE_REGISTRATION` | Disable user registration                                                                  |
+| `ZIIT_GITHUB_CLIENT_ID`     | GitHub OAuth client ID                                                                     |
+| `ZIIT_GITHUB_CLIENT_SECRET` | GitHub OAuth client secret                                                                 |
+| `ZIIT_EPILOGUE_APP_ID`      | Epilogue OAuth application ID                                                              |
+| `ZIIT_EPILOGUE_APP_SECRET`  | Epilogue OAuth application secret                                                          |
 
 <Callout type="warn">
   Be sure to replace the example values with your actual configuration details before proceeding.
